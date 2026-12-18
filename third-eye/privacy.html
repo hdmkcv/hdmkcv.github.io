@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Privacy Policy | Third Eye – Object Describer</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f7fa; color: #172b3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.7; }
+    a { color: #075985; text-decoration-thickness: .09em; text-underline-offset: .16em; }
+    a:visited { color: #56358a; }
+    a:focus-visible { outline: 3px solid #a33b00; outline-offset: 3px; border-radius: 2px; }
+    .skip-link { position: absolute; left: -10000px; top: 1rem; z-index: 1; padding: .7rem 1rem; background: #fff; color: #172b3a; }
+    .skip-link:focus { left: 1rem; }
+    header, main, footer { width: min(100% - 2rem, 54rem); margin-inline: auto; }
+    header { padding: 2rem 0 1rem; }
+    main { padding: 0 0 3rem; }
+    footer { border-top: 1px solid #526575; padding: 1.25rem 0 2rem; }
+    h1, h2, h3 { line-height: 1.25; color: #102b40; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin: 0 0 .5rem; }
+    h2 { font-size: 1.65rem; margin: 2.5rem 0 1rem; padding-top: 1.25rem; border-top: 2px solid #526575; }
+    h3 { font-size: 1.15rem; margin: 1.6rem 0 .35rem; }
+    p, ul { margin: .5rem 0 1rem; }
+    li { margin: .35rem 0; }
+    .updated { color: #354c5d; }
+    .contact { padding: 1rem 1.25rem; background: #e7eef4; border-left: .3rem solid #075985; }
+    .language-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: .8rem 0; }
+    @media (max-width: 36rem) { header, main, footer { width: min(100% - 1.25rem, 54rem); } }
+    @media print { :root { background: #fff; } a { color: #000; } .skip-link, .language-nav { display: none; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to policy</a>
+  <header>
+    <h1>Third Eye – Object Describer</h1>
+    <p class="updated">Privacy Policy · Last updated December 18, 2026</p>
+    <nav class="language-nav" aria-label="Policy languages">
+      <a href="#english">English</a>
+      <a href="#vietnamese" lang="vi">Tiếng Việt</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section lang="en" aria-labelledby="english">
+      <h2 id="english">English</h2>
+      <h3>Developer and contact</h3>
+      <p class="contact">Third Eye – Object Describer is published by Đỗ Mai Khánh Hoàng. For privacy questions or requests about this policy, contact <a href="mailto:hdmk.cv@gmail.com">hdmk.cv@gmail.com</a>.</p>
+
+      <h3>What the app does</h3>
+      <p>The app uses the phone’s camera and a bundled object-recognition model to provide spoken cues about some objects in view. Camera access starts only after you start a scan and grant permission. The app does not create an account, save camera frames as photos or videos, or send camera images or recognition results to the developer’s servers.</p>
+
+      <h3>Camera and on-device processing</h3>
+      <p>Camera frames are held temporarily in memory and analyzed on the device. They are released after analysis; the app does not retain them for later scans. Google’s MediaPipe Tasks Privacy Notice says input data such as images is not sent to Google servers. The app itself does not upload recognition results.</p>
+
+      <h3>Speech</h3>
+      <p>On Android, speech uses Android’s text-to-speech service and an installed voice that does not require a network connection. The app does not download voice data; installing or downloading voices in Android settings is a separate system action.</p>
+      <p>On iOS, speech uses Apple’s AVSpeechSynthesizer and voices available through iOS. iOS manages voice availability and any voice downloads. The app does not send speech text or audio to its own server. Scanning and speech do not require a network connection, but the iOS MediaPipe SDK sends its performance and usage metrics to Google when network access is available.</p>
+
+      <h3>Network and third-party SDK metrics</h3>
+      <p>The Android app removes the Internet and network-state permissions, so its bundled MediaPipe measurement code cannot send data off the device. The app does not have an account service, advertising, or a publisher-operated analytics service.</p>
+      <p>The iOS app includes Google’s MediaPipe Tasks SDK. Google’s privacy notice says MediaPipe Tasks sends metrics about API performance and usage to Google, which Google uses to measure performance and usage, debug, maintain, and improve MediaPipe Tasks. This metrics flow is separate from camera input: the notice says input data such as images is processed on-device and is not sent to Google. The app does not control Google’s handling or retention of these SDK metrics. Google states that app publishers are responsible for obtaining informed consent about this metrics processing where required by applicable law. See Google’s <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks Privacy Notice</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for more information. iOS has no Android-style Internet permission that this app can use to block all network access.</p>
+
+      <h3>Permissions</h3>
+      <p>On Android, Camera is used for scanning; Android 13 and later may request Notifications for the ongoing camera-service notification; VIBRATE supports optional haptic feedback. The app does not request microphone, location, read-storage, or Internet access.</p>
+      <p>On iOS, Camera is used for scanning. The app does not request microphone, location, or photo-library access.</p>
+
+      <h3>Preferences stored on the device</h3>
+      <p>Settings such as spoken language, speech rate, recognition threshold, scan and repeat intervals, obstacle-only filtering, vibration, and onboarding status are stored locally. Android stores them in the app’s private preferences; iOS stores them using UserDefaults. They are not sent to the developer. They remain until app data is cleared on Android or the app is removed. Camera frames are temporary in-memory data, not stored preferences.</p>
+      <p>The iOS app’s <code>PrivacyInfo.xcprivacy</code> manifest declares that the app does not track users and lists no app-collected data types. It declares use of the UserDefaults API for the stated required reason (CA92.1). The MediaPipe SDK has its own privacy disclosures; the app manifest does not replace the SDK’s disclosures or the metrics explanation above.</p>
+
+      <h3>Tracking, sharing, and retention</h3>
+      <p>The publisher does not use advertising, cross-app tracking, or a publisher-operated analytics service. The app does not send images or recognition results to the publisher. On iOS, the MediaPipe SDK’s performance and usage metrics are sent to Google as described above. The publisher maintains no account or app-server data. Local settings remain on the device until cleared or the app is removed; frames are held only temporarily for analysis. Google’s handling of SDK metrics is described in the Google notices linked above.</p>
+
+      <h3>Children</h3>
+      <p>The app does not require an account or ask for a child’s name or contact details. A parent or guardian may contact <a href="mailto:hdmk.cv@gmail.com">hdmk.cv@gmail.com</a> with questions about data handled by the app or its SDK.</p>
+
+      <h3>Changes to this policy</h3>
+      <p>If the app’s permissions, SDKs, or data practices change, this policy will be updated at the same public address. Please review this page for the latest version.</p>
+    </section>
+
+    <section lang="vi" aria-labelledby="vietnamese">
+      <h2 id="vietnamese">Tiếng Việt</h2>
+      <h3>Nhà phát triển và liên hệ</h3>
+      <p class="contact">Third Eye – Object Describer do Đỗ Mai Khánh Hoàng phát hành. Nếu có câu hỏi hoặc yêu cầu liên quan đến quyền riêng tư và chính sách này, vui lòng liên hệ <a href="mailto:hdmk.cv@gmail.com">hdmk.cv@gmail.com</a>.</p>
+
+      <h3>Ứng dụng làm gì</h3>
+      <p>Ứng dụng dùng camera điện thoại và mô hình nhận diện vật thể đi kèm để đọc gợi ý về một số vật trong khung hình. Camera chỉ bắt đầu hoạt động sau khi bạn bắt đầu quét và cấp quyền. Ứng dụng không tạo tài khoản, không lưu khung hình thành ảnh hoặc video và không gửi hình ảnh camera hay kết quả nhận diện tới máy chủ của nhà phát triển.</p>
+
+      <h3>Camera và xử lý trên thiết bị</h3>
+      <p>Khung hình camera chỉ được giữ tạm trong bộ nhớ và phân tích trên thiết bị; sau đó được giải phóng, không giữ lại cho lượt quét sau. Theo <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">Thông báo quyền riêng tư MediaPipe Tasks</a> của Google, dữ liệu đầu vào như hình ảnh không được gửi tới máy chủ Google. Ứng dụng không tải kết quả nhận diện lên máy chủ.</p>
+
+      <h3>Giọng đọc</h3>
+      <p>Trên Android, giọng đọc dùng dịch vụ chuyển văn bản thành giọng nói của Android và giọng đã cài đặt không cần kết nối mạng. Ứng dụng không tải dữ liệu giọng; việc cài hoặc tải giọng trong Cài đặt Android là thao tác riêng của hệ thống.</p>
+      <p>Trên iOS, giọng đọc dùng AVSpeechSynthesizer của Apple và giọng có sẵn qua iOS. iOS quản lý tình trạng có sẵn và việc tải giọng. Ứng dụng không gửi văn bản hoặc âm thanh giọng đọc tới máy chủ riêng. Quét và đọc không cần kết nối mạng, nhưng SDK MediaPipe trên iOS gửi số liệu hiệu năng và mức sử dụng API tới Google khi có kết nối mạng.</p>
+
+      <h3>Mạng và số liệu từ SDK bên thứ ba</h3>
+      <p>Ứng dụng Android gỡ quyền Internet và quyền xem trạng thái mạng; vì vậy mã đo lường MediaPipe được đóng gói không thể gửi dữ liệu ra khỏi thiết bị. Ứng dụng không có dịch vụ tài khoản, quảng cáo hoặc hệ thống phân tích do nhà phát hành vận hành.</p>
+      <p>Ứng dụng iOS có SDK MediaPipe Tasks của Google. Theo thông báo quyền riêng tư của Google, MediaPipe Tasks gửi cho Google số liệu về hiệu năng và mức sử dụng API; Google dùng các số liệu này để đo hiệu năng, mức sử dụng, gỡ lỗi, duy trì và cải thiện MediaPipe Tasks. Luồng số liệu này tách biệt với dữ liệu camera: thông báo cho biết dữ liệu đầu vào như hình ảnh được xử lý trên thiết bị và không gửi tới Google. Ứng dụng không kiểm soát cách Google xử lý hoặc lưu giữ số liệu SDK. Google nêu rõ nhà phát hành ứng dụng có trách nhiệm xin sự đồng ý có hiểu biết về việc xử lý số liệu này khi luật hiện hành yêu cầu. Xem <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">Thông báo quyền riêng tư MediaPipe Tasks</a> và <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a> để biết thêm. iOS không có quyền Internet tương đương Android để ứng dụng chặn toàn bộ kết nối mạng.</p>
+
+      <h3>Quyền truy cập</h3>
+      <p>Trên Android, Camera được dùng để quét; Android 13 trở lên có thể yêu cầu quyền Thông báo cho thông báo thường trực của dịch vụ camera; VIBRATE dùng cho phản hồi rung tùy chọn. Ứng dụng không yêu cầu quyền microphone, vị trí, đọc bộ nhớ hoặc Internet.</p>
+      <p>Trên iOS, Camera được dùng để quét. Ứng dụng không yêu cầu quyền microphone, vị trí hoặc thư viện ảnh.</p>
+
+      <h3>Cài đặt lưu trên thiết bị</h3>
+      <p>Các cài đặt như ngôn ngữ đọc, tốc độ đọc, ngưỡng nhận diện, nhịp quét và đọc lặp, bộ lọc chỉ báo vật cản, rung và trạng thái đã xem hướng dẫn được lưu cục bộ. Android lưu chúng trong vùng cài đặt riêng của ứng dụng; iOS lưu bằng UserDefaults. Các cài đặt này không được gửi cho nhà phát triển. Chúng còn trên thiết bị đến khi người dùng xóa dữ liệu ứng dụng trên Android hoặc gỡ ứng dụng. Khung hình camera chỉ tồn tại tạm trong bộ nhớ để phân tích, không phải cài đặt được lưu.</p>
+      <p>Tệp <code>PrivacyInfo.xcprivacy</code> của ứng dụng iOS khai báo ứng dụng không theo dõi người dùng và không có loại dữ liệu do ứng dụng thu thập được liệt kê. Tệp khai báo việc dùng API UserDefaults với lý do bắt buộc CA92.1. SDK MediaPipe có khai báo quyền riêng tư riêng; manifest của ứng dụng không thay thế khai báo SDK hoặc phần giải thích về số liệu SDK ở trên.</p>
+
+      <h3>Theo dõi, chia sẻ và lưu giữ</h3>
+      <p>Nhà phát hành không dùng quảng cáo, theo dõi người dùng giữa các ứng dụng hoặc dịch vụ phân tích do nhà phát hành vận hành. Ứng dụng không gửi hình ảnh hoặc kết quả nhận diện cho nhà phát hành. Trên iOS, SDK MediaPipe gửi số liệu hiệu năng và mức sử dụng API tới Google như mô tả ở trên. Nhà phát hành không duy trì tài khoản hay dữ liệu trên máy chủ của ứng dụng. Cài đặt cục bộ còn trên thiết bị đến khi bị xóa hoặc gỡ ứng dụng; khung hình chỉ được giữ tạm để phân tích. Cách Google xử lý số liệu SDK được mô tả trong các thông báo của Google đã liên kết ở trên.</p>
+
+      <h3>Trẻ em</h3>
+      <p>Ứng dụng không yêu cầu tạo tài khoản hoặc hỏi tên và thông tin liên hệ của trẻ em. Cha mẹ hoặc người giám hộ có thể liên hệ <a href="mailto:hdmk.cv@gmail.com">hdmk.cv@gmail.com</a> nếu có câu hỏi về dữ liệu do ứng dụng hoặc SDK xử lý.</p>
+
+      <h3>Thay đổi chính sách</h3>
+      <p>Nếu quyền truy cập, SDK hoặc cách xử lý dữ liệu của ứng dụng thay đổi, chính sách này sẽ được cập nhật tại cùng địa chỉ công khai. Hãy xem trang này để biết phiên bản mới nhất.</p>
+    </section>
+  </main>
+  <footer>
+    <p><a href="index.html">Support / Hỗ trợ</a></p>
+  </footer>
+</body>
+</html>
