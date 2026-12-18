@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Support | Third Eye – Object Describer</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f7fa; color: #172b3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.7; }
+    a { color: #075985; text-decoration-thickness: .09em; text-underline-offset: .16em; }
+    a:visited { color: #56358a; }
+    a:focus-visible { outline: 3px solid #a33b00; outline-offset: 3px; border-radius: 2px; }
+    .skip-link { position: absolute; left: -10000px; top: 1rem; z-index: 1; padding: .7rem 1rem; background: #fff; color: #172b3a; }
+    .skip-link:focus { left: 1rem; }
+    header, main, footer { width: min(100% - 2rem, 54rem); margin-inline: auto; }
+    header { padding: 2rem 0 1rem; }
+    main { padding: 0 0 3rem; }
+    footer { border-top: 1px solid #526575; padding: 1.25rem 0 2rem; }
+    h1, h2, h3 { line-height: 1.25; color: #102b40; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin: 0 0 .5rem; }
+    h2 { font-size: 1.65rem; margin: 2.5rem 0 1rem; padding-top: 1.25rem; border-top: 2px solid #526575; }
+    h3 { font-size: 1.15rem; margin: 1.6rem 0 .35rem; }
+    p, ul { margin: .5rem 0 1rem; }
+    li { margin: .35rem 0; }
+    .lede { font-size: 1.15rem; }
+    .contact, .safety { padding: 1rem 1.25rem; background: #e7eef4; border-left: .3rem solid #075985; }
+    .safety { border-left-color: #8a3b00; }
+    .language-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: .8rem 0; }
+    @media (max-width: 36rem) { header, main, footer { width: min(100% - 1.25rem, 54rem); } }
+    @media print { :root { background: #fff; } a { color: #000; } .skip-link, .language-nav { display: none; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to support information</a>
+  <header>
+    <h1>Third Eye – Object Describer</h1>
+    <p class="lede">Support and safe-use information</p>
+    <nav class="language-nav" aria-label="Page languages">
+      <a href="#english">English</a>
+      <a href="#vietnamese" lang="vi">Tiếng Việt</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section lang="en" aria-labelledby="english">
+      <h2 id="english">English</h2>
+      <h3>What the app does</h3>
+      <p>Third Eye – Object Describer is an assistive tool for blind and low-vision people. It uses the rear camera and an on-device model to recognize 80 COCO object classes and provide spoken cues about an object, its general direction, and an estimated near/far range. Optional vibration is available. It may miss or misidentify objects and does not measure actual distance.</p>
+
+      <h3>How to use it</h3>
+      <ol>
+        <li>Secure the phone in a chest pocket with the rear camera facing forward and not covered.</li>
+        <li>Open the app, grant camera permission, and start scanning. Keep the phone secure and the camera unobstructed.</li>
+        <li>On iPhone, keep the app open in the foreground while scanning; iOS may stop camera access when the app goes into the background. On Android, use the app or its ongoing notification to control the scan.</li>
+        <li>Use compatible offline speech voices installed through the device’s speech settings. Headphones may make spoken cues easier to hear privately.</li>
+      </ol>
+
+      <h3>Safety limitations</h3>
+      <p class="safety">This app is an aid, not a mobility or safety device. It does not replace a white cane, guide dog, orientation and mobility training, or careful attention to your surroundings. It may miss objects or describe them incorrectly; its near/far cue is only an estimate and is not a measured distance. Do not rely on it to detect stairs, holes, traffic, or other hazards. Try the app in a safe, familiar place and stop using it if it distracts you or feels unsafe.</p>
+
+      <h3>Privacy and contact</h3>
+      <p>Camera images are processed on the device and are not sent to the developer. On iOS, the SDK sends performance and API-usage metrics to Google when network access is available; details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+      <p class="contact">For support, contact <a href="mailto:hdmk.cv@gmail.com">hdmk.cv@gmail.com</a>.</p>
+    </section>
+
+    <section lang="vi" aria-labelledby="vietnamese">
+      <h2 id="vietnamese">Tiếng Việt</h2>
+      <h3>Ứng dụng làm gì</h3>
+      <p>Third Eye – Object Describer là công cụ hỗ trợ người mù và người khiếm thị. Ứng dụng dùng camera sau và mô hình chạy trên thiết bị để nhận diện 80 loại vật thể COCO, sau đó đọc tên vật, hướng tổng quát và gợi ý gần/xa ước lượng. Có thể bật rung tùy chọn. Ứng dụng có thể bỏ sót hoặc nhận diện nhầm; gợi ý gần/xa không phải khoảng cách đo được.</p>
+
+      <h3>Cách sử dụng</h3>
+      <ol>
+        <li>Cố định điện thoại trong túi áo trước ngực, hướng camera sau ra phía trước và không che camera.</li>
+        <li>Mở ứng dụng, cấp quyền camera và bắt đầu quét. Giữ điện thoại chắc chắn, bảo đảm camera không bị che.</li>
+        <li>Trên iPhone, giữ ứng dụng mở ở màn hình trước trong khi quét; iOS có thể dừng camera khi ứng dụng chuyển xuống nền. Trên Android, dùng ứng dụng hoặc thông báo thường trực để điều khiển lượt quét.</li>
+        <li>Dùng giọng ngoại tuyến tương thích đã cài trong cài đặt giọng đọc của thiết bị. Tai nghe có thể giúp nghe thông báo riêng tư hơn.</li>
+      </ol>
+
+      <h3>Giới hạn an toàn</h3>
+      <p class="safety">Ứng dụng chỉ hỗ trợ, không phải thiết bị di chuyển hay bảo đảm an toàn. Ứng dụng không thay thế gậy trắng, chó dẫn đường, huấn luyện định hướng và di chuyển hoặc việc chú ý cẩn thận đến môi trường xung quanh. Ứng dụng có thể bỏ sót hoặc mô tả sai vật thể; gợi ý gần/xa chỉ là ước lượng, không phải khoảng cách đo được. Không dựa vào ứng dụng để phát hiện bậc thang, hố, xe cộ hay mối nguy khác. Hãy thử ở nơi quen thuộc, an toàn và dừng sử dụng nếu ứng dụng làm bạn mất tập trung hoặc cảm thấy không an toàn.</p>
+
+      <h3>Quyền riêng tư và liên hệ</h3>
+      <p>Hình ảnh camera được xử lý trên thiết bị và không gửi tới nhà phát triển. Trên iOS, SDK gửi số liệu hiệu năng và mức sử dụng API tới Google khi có kết nối mạng; xem chi tiết trong <a href="privacy.html">Chính sách quyền riêng tư</a>.</p>
+      <p class="contact">Để được hỗ trợ, vui lòng liên hệ <a href="mailto:hdmk.cv@gmail.com">hdmk.cv@gmail.com</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <p><a href="privacy.html">Privacy Policy / Chính sách quyền riêng tư</a></p>
+  </footer>
+</body>
+</html>
